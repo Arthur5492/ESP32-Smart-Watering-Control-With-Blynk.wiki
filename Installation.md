@@ -24,6 +24,19 @@ Siga as instruções abaixo para configurar o projeto em seu ambiente local:
 ## **Conexão Blynk**
 ensinar a conexao blynk, ja falo como no zap
 
+## **Conexão do Circuito**
+- **Foto do Hardware**
+- Colocar: !Cuidado! Você pode modificar a conexão dos pinos dos componentes, mas se atente que alguns pinos não funcionarão, veja(colocar link do Hardware necessario pra mostrar os pinos do esp), caso queira, basta mudar a seção de pinos no main.cpp: 
+´´´  
+//PINS
+  waterTank.setWaterLevelPins(18,19);
+  soilMoisture.setPIN(34);
+  dht11.setPIN(33);
+  waterTank.setSolenoidPin(14);
+  irrigationSystem.setPumpPIN(27);
+  //ENDPINS
+´´´
+
 - **Enviar o Código para o ESP32:**
      - Conecte seu ESP32 ao computador via cabo USB.
      - No VS Code, clique no ícone do PlatformIO no canto esquerdo.
