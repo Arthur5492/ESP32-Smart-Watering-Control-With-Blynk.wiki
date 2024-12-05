@@ -6,8 +6,8 @@ Este espaço é dedicado à documentação do projeto **ESP32 Smart Watering Con
 
 ## **Índice**
 1. [Introdução](#introdução)
-2. [Guia de Instalação](#guia-de-instalação)
-3. [Hardware Necessário](#hardware-necessário)
+2. [Hardware Necessário](#hardware-necessário)
+3. [Guia de Instalação](#guia-de-instalação)
 4. [Estrutura do Projeto](#estrutura-do-projeto)
 
 
