@@ -73,7 +73,7 @@ void loop() {
 
 <details>
   <summary> Soil Moisture sensor:</summary>
-Sensor de umidade do solo.
+Sensor de umidade do solo. Ele conta com um comparador LM393, que compara dois sinais analógicos e fornece uma saída digital baseada no resultado dessa comparação.
 
 ![image](https://github.com/user-attachments/assets/51d7ffd2-15f6-45db-8018-580211f19da1)
 
