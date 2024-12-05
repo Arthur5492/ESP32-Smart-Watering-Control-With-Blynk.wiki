@@ -3,7 +3,8 @@
 Neste tópico serão listados os componentes/materiais essenciais utilizados para o seu funcionamento geral do projeto, contendo seus nomes e informações necessárias para o entendimento da organização e montagem dele, tendo como base o microcontrolador(ESP32), sendo o núcleo do sistema, assim como sensores conectados a ele para o envio e recebimento de dados.
 
 
-##**ESP32**
+<details>
+<summary>ESP32:</summary>
 Microcontrolador responsável pelo funcionamento geral do sistema, controlando os sensores, assim como enviando os dados recebidos para o usuário.
 
 ![image](https://github.com/user-attachments/assets/37ea4bbb-8f1e-4767-b633-c8272073e4ed)
@@ -33,7 +34,7 @@ void loop() {
 }
 
 ```
-
+</details>
 
 <details>
   <summary> DHT11:</summary>
