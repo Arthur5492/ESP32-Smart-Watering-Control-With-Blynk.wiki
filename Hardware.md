@@ -5,7 +5,7 @@ Neste tópico serão listados os componentes/materiais essenciais utilizados par
 
 <details>
 <summary>ESP32:</summary>
-Microcontrolador responsável pelo funcionamento geral do sistema, controlando os sensores, assim como enviando os dados recebidos para o usuário.
+Microcontrolador responsável pelo funcionamento geral do sistema, recebendo sinais dos sensores, controlando os dispositivos, assim como enviando os dados recebidos para o usuário.
 
 ![image](https://github.com/user-attachments/assets/37ea4bbb-8f1e-4767-b633-c8272073e4ed)
 
@@ -95,6 +95,13 @@ void loop() {
 ```
 </details>
 
+<details>
+  <summary> Sensor de Nível de Água:</summary>
+Sensor de nível de agua do tanque.
+
+![image](https://github.com/user-attachments/assets/a6a02256-d38e-4168-acee-72c46d93c5d3)
+
+</details>
 
 <details>
   <summary> RS385(12v):</summary>
@@ -125,8 +132,8 @@ void loop() {
 
 
 <details>
-  <summary> Solenoide:</summary>
-Dispositivo utilizado para abrir e fechar válvulas de água no sistema de irrigação.
+  <summary> Válvula Solenoide:</summary>
+Dispositivo responsável por abrir e fechar a válvula, controlando a passagem de água para o enchimento do tanque.
 
 ![image](https://github.com/user-attachments/assets/52bec764-fd37-4ba8-826d-19189be3b9c6)
 
