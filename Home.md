@@ -7,10 +7,11 @@ Este espaço é dedicado à documentação do projeto **ESP32 Smart Watering Con
 ## **Índice**
 1. [Introdução](#introdução)
 2. [Guia de Instalação](#guia-de-instalação)
-3. [Estrutura do Projeto](#estrutura-do-projeto)
-4. [Contribuindo](#contribuindo)
-5. [FAQ](#faq)
-6. [Referências](#referências)
+3. [Hardware Necessário](#hardware-necessário)
+2. [Estrutura do Projeto](#estrutura-do-projeto)
+5. [Contribuindo](#contribuindo)
+6. [FAQ](#faq)
+7. [Referências](#referências)
 
 ---
 
@@ -18,7 +19,8 @@ Este espaço é dedicado à documentação do projeto **ESP32 Smart Watering Con
 
 O objetivo desse projeto é desenvolver um sistema de irrigação automática para uma Horta Medicinal contida na UFSC - Campus Araranguá. Esse trabalho é destinado a matéria Projeto Integrador I, contendo 4 membros no grupo: Arthur Rodrigues, Fernando Moretti, Lucas Schemes e Pedro Magnavita. Ao criar o sistema, ele torna mais eficiente o processo de monitoramento da horta, uma vez que possui sensores de controle de temperatura e umidade, trazendo como solução a irrigação automática quando for necessário, visando tornar mais fácil a rotina dos responsáveis por ela. 
 
----
+
+
 ## **Hardware Necessário**
 
 Neste tópico serão listados os componentes/materiais essenciais utilizados para o seu funcionamento geral do projeto, contendo seus nomes e informações necessárias para o entendimento da organização e montagem dele, tendo como base o microcontrolador(ESP32), sendo o núcleo do sistema, assim como sensores conectados a ele para o envio e recebimento de dados.
@@ -31,8 +33,6 @@ Neste tópico serão listados os componentes/materiais essenciais utilizados par
 - **Solenoide**: dispositivo utilizado para abrir e fechar válvulas de água no sistema de irrigação.
 - **Relé**: interruptor controlado eletricamente, permitindo o acionamento de dispositivos de maior potência, como válvulas e bombas.
 - **Fios Jumper**: responsáveis pela conexão entre os componentes de hardware do sistema.
-
-
 
 
 
@@ -68,7 +68,7 @@ Siga as instruções abaixo para configurar o projeto em seu ambiente local:
     pio run --target upload
     ```
 
----
+
 
 ## **Estrutura do Projeto**
 
