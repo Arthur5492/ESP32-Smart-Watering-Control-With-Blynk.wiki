@@ -1,4 +1,4 @@
-## **Guia de Instalação**
+## **Instalar o projeto**
 
 Siga as instruções abaixo para configurar o projeto em seu ambiente local:
 
@@ -15,11 +15,14 @@ Siga as instruções abaixo para configurar o projeto em seu ambiente local:
      - Acesse a aba de extensões (ícone de quadrados no menu lateral ou Ctrl+Shift+X).
      - Pesquise por PlatformIO IDE e clique em "Instalar".
 
-3. Execute o projeto:
+3. Abra o projeto:
      
 - **Abrir o Projeto no VS Code:**
      - No VS Code, vá em Arquivo > Abrir Pasta.
      - Selecione o diretório do projeto clonado.
+
+## **Conexão Blynk**
+ensinar a conexao blynk, ja falo como no zap
 
 - **Enviar o Código para o ESP32:**
      - Conecte seu ESP32 ao computador via cabo USB.
