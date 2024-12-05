@@ -25,7 +25,7 @@ Neste tópico serão listados os componentes/materiais essenciais utilizados par
 
 - **ESP32**: microcontrolador responsável pelo funcionamento geral do sistema, controlando os sensores, assim como enviando os dados recebidos para o usuário.
 - **DHT11**: sensor de temperatura e umidade do ar.
-- **Soil Misture sensor**: sensor de umidade do solo. 
+- **Soil Moisture sensor**: sensor de umidade do solo. 
 - **RS385(12v)**: bomba d'agua para irrigar a horta medicinal.
 - **Cabo Micro USB**: acessório de conexão utilizado para transferir dados e fornecer energia.
 - **Solenoide**: dispositivo utilizado para abrir e fechar válvulas de água no sistema de irrigação.
@@ -41,16 +41,28 @@ Neste tópico serão listados os componentes/materiais essenciais utilizados par
 Siga as instruções abaixo para configurar o projeto em seu ambiente local:
 
 1. Clone este repositório:
+    Use o seguinte comando no terminal:
     ```bash
-    git clone https://github.com/usuario/repo.git
+    git clone https://github.com/Arthur5492/ESP32-Smart-Watering-Control-With-Blynk/
     ```
 2. Instale as dependências:
     ```bash
-    [instruções de instalação específicas]
+    Instalar o PlatformIO IDE:
+     - Abra o Visual Studio Code (VS Code).
+     - Acesse a aba de extensões (ícone de quadrados no menu lateral ou Ctrl+Shift+X).
+     - Pesquise por PlatformIO IDE e clique em "Instalar".
     ```
 3. Execute o projeto:
+     Abrir o Projeto no VS Code
+     - No VS Code, vá em Arquivo > Abrir Pasta.
+     - Selecione o diretório do projeto clonado.
+
+     Enviar o Código para o ESP32
+     - Conecte seu ESP32 ao computador via cabo USB.
+     - No VS Code, clique no ícone do PlatformIO no canto esquerdo.
+     - Escolha a opção Upload ou clique no botão em forma de seta para carregar o código para o ESP32.
     ```bash
-    [comando para rodar o projeto]
+    pio run --target upload
     ```
 
 ---
