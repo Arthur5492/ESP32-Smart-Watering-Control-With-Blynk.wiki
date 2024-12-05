@@ -1,4 +1,4 @@
-## **Instalar o projeto**
+## **Instalação do projeto**
 
 Siga as instruções abaixo para configurar o projeto em seu ambiente local:
 
