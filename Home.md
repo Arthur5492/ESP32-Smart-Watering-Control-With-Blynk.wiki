@@ -57,5 +57,8 @@ Siga as instruções abaixo para configurar o projeto em seu ambiente local:
 
 ## **Estrutura do Projeto**
 
+![image](https://github.com/user-attachments/assets/88fe33f7-acf0-4c17-a19a-dde27ac270ae)
+
+
 Uma visão geral da organização dos diretórios e arquivos no projeto:
 
