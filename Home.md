@@ -52,9 +52,7 @@ Siga as instruções abaixo para configurar o projeto em seu ambiente local:
      - Abra o Visual Studio Code (VS Code).
      - Acesse a aba de extensões (ícone de quadrados no menu lateral ou Ctrl+Shift+X).
      - Pesquise por PlatformIO IDE e clique em "Instalar".
-    ```bash
-    
-    ```
+
 3. Execute o projeto:
      
      Abrir o Projeto no VS Code
