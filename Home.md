@@ -41,12 +41,14 @@ Neste tópico serão listados os componentes/materiais essenciais utilizados par
 Siga as instruções abaixo para configurar o projeto em seu ambiente local:
 
 1. Clone este repositório:
+    
     Use o seguinte comando no terminal:
     ```bash
     git clone https://github.com/Arthur5492/ESP32-Smart-Watering-Control-With-Blynk/
     ```
 2. Instale as dependências:
-    Instalar o PlatformIO IDE:
+    
+     Instalar o PlatformIO IDE:
      - Abra o Visual Studio Code (VS Code).
      - Acesse a aba de extensões (ícone de quadrados no menu lateral ou Ctrl+Shift+X).
      - Pesquise por PlatformIO IDE e clique em "Instalar".
@@ -54,6 +56,7 @@ Siga as instruções abaixo para configurar o projeto em seu ambiente local:
     
     ```
 3. Execute o projeto:
+     
      Abrir o Projeto no VS Code
      - No VS Code, vá em Arquivo > Abrir Pasta.
      - Selecione o diretório do projeto clonado.
