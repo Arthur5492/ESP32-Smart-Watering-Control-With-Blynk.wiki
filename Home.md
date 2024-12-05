@@ -55,15 +55,15 @@ Siga as instruções abaixo para configurar o projeto em seu ambiente local:
 
 3. Execute o projeto:
      
-     Abrir o Projeto no VS Code
+     Abrir o Projeto no VS Code:
      - No VS Code, vá em Arquivo > Abrir Pasta.
      - Selecione o diretório do projeto clonado.
 
-     Enviar o Código para o ESP32
+     Enviar o Código para o ESP32:
      - Conecte seu ESP32 ao computador via cabo USB.
      - No VS Code, clique no ícone do PlatformIO no canto esquerdo.
      - Escolha a opção Upload ou clique no botão em forma de seta para carregar o código para o ESP32.
-     - Use o seguinte comando para rodar:
+     - Use o seguinte comando para rodar o programa:
     ```bash
     pio run --target upload
     ```
