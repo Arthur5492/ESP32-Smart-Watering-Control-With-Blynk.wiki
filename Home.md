@@ -8,8 +8,8 @@ Este espaço é dedicado à documentação do projeto **ESP32 Smart Watering Con
 1. [Introdução](#introdução)
 2. [Guia de Instalação](#guia-de-instalação)
 3. [Hardware Necessário](#hardware-necessário)
-2. [Estrutura do Projeto](#estrutura-do-projeto)
-5. [Contribuindo](#contribuindo)
+4. [Estrutura do Projeto](#estrutura-do-projeto)
+
 
 ---
 
@@ -27,6 +27,8 @@ Neste tópico serão listados os componentes/materiais essenciais utilizados par
 <details>
   <summary> ESP32:</summary>
 Microcontrolador responsável pelo funcionamento geral do sistema, controlando os sensores, assim como enviando os dados recebidos para o usuário.
+
+![image](https://github.com/user-attachments/assets/37ea4bbb-8f1e-4767-b633-c8272073e4ed)
 
 Código genérico em C++:
 ```cpp
@@ -59,6 +61,8 @@ void loop() {
 <details>
   <summary> DHT11:</summary>
 Sensor de temperatura e umidade do ar.
+
+![image](https://github.com/user-attachments/assets/febe7744-fd0c-448d-90e5-4257bd5daaed)
 
 Código genérico em C++:
 ```cpp
@@ -93,6 +97,8 @@ void loop() {
   <summary> Soil Moisture sensor:</summary>
 Sensor de umidade do solo.
 
+![image](https://github.com/user-attachments/assets/51d7ffd2-15f6-45db-8018-580211f19da1)
+
 Código genérico em c++:
 ```cpp
 #define SOIL_PIN 34 // Entrada analógica do ESP32 conectada ao sensor
@@ -115,6 +121,8 @@ void loop() {
 <details>
   <summary> RS385(12v):</summary>
 Bomba d'agua responsável por bombear a agua para irrigar a horta medicinal.
+
+![image](https://github.com/user-attachments/assets/28d1a18e-fff2-4fee-a839-01020e0b8638)
 
 Código genérico em c++:
 ```cpp
@@ -142,6 +150,8 @@ void loop() {
   <summary> Solenoide:</summary>
 Dispositivo utilizado para abrir e fechar válvulas de água no sistema de irrigação.
 
+![image](https://github.com/user-attachments/assets/52bec764-fd37-4ba8-826d-19189be3b9c6)
+
 Código genérico em c++:
 ```cpp
 #define SOLENOIDE_PIN 26 // Pino digital para controlar o relé da válvula
@@ -167,6 +177,8 @@ void loop() {
 <details>
   <summary> Relé:</summary>
 Interruptor controlado eletricamente, permitindo o acionamento de dispositivos de maior potência, como válvulas e bombas.
+
+![image](https://github.com/user-attachments/assets/aef2c849-6fe2-42a3-965e-e74557469b1c)
 
 Código genérico em c++:
 ```cpp
