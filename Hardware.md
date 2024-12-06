@@ -97,10 +97,52 @@ void loop() {
 
 <details>
   <summary> Sensor de Nível de Água:</summary>
-Sensor de nível de agua do tanque.
+Sensor de nível de agua do tanque. Serão dois, um de nível alto e outro de nível baixo.
 
 ![image](https://github.com/user-attachments/assets/a6a02256-d38e-4168-acee-72c46d93c5d3)
 
+```cpp
+#define SENSOR_BAIXO_PIN 2  // Pino para o sensor de nível baixo
+#define SENSOR_ALTO_PIN 3   // Pino para o sensor de nível alto
+#define BOMBA_PIN 4         // Pino para o controle da bomba d'água
+
+void setup() {
+  pinMode(SENSOR_BAIXO_PIN, INPUT);  // Configura o sensor de nível baixo como entrada
+  pinMode(SENSOR_ALTO_PIN, INPUT);   // Configura o sensor de nível alto como entrada
+  pinMode(BOMBA_PIN, OUTPUT);        // Configura a bomba como saída
+  
+  // Inicializa o sistema
+  digitalWrite(BOMBA_PIN, LOW);      // Garante que a bomba começa desligada
+  Serial.begin(9600);               // Inicializa a comunicação serial
+}
+
+void loop() {
+  // Lê os estados dos sensores
+  bool nivelBaixo = digitalRead(SENSOR_BAIXO_PIN);
+  bool nivelAlto = digitalRead(SENSOR_ALTO_PIN);
+
+  // Exibe os estados no monitor serial
+  Serial.print("Nível baixo: ");
+  Serial.println(nivelBaixo ? "ATIVO" : "INATIVO");
+  
+  Serial.print("Nível alto: ");
+  Serial.println(nivelAlto ? "ATIVO" : "INATIVO");
+
+  // Lógica de controle da bomba
+  if (nivelBaixo == LOW && nivelAlto == LOW) {
+    // Ambos os sensores estão inativos: tanque está vazio
+    digitalWrite(BOMBA_PIN, HIGH);  // Liga a bomba
+    Serial.println("Bomba LIGADA: Enchendo o tanque...");
+  } else if (nivelAlto == HIGH) {
+    // Sensor de nível alto ativo: tanque está cheio
+    digitalWrite(BOMBA_PIN, LOW);   // Desliga a bomba
+    Serial.println("Bomba DESLIGADA: Tanque cheio.");
+  }
+
+  // Pequeno atraso para estabilizar leituras
+  delay(500);
+}
+```
 </details>
 
 <details>
