@@ -5,4 +5,8 @@ Este espaço é dedicado à documentação do projeto **ESP32 Smart Watering Con
 
 ## **Introdução**
 
-O objetivo desse projeto é desenvolver um sistema de irrigação automática para uma Horta Medicinal nas dependências da UFSC - Campus Araranguá. Esse trabalho é destinado a matéria Projeto Integrador I, contendo 4 membros no grupo: Arthur Rodrigues, Fernando Moretti, Lucas Schemes e Pedro Magnavita. O sistema torna o processo de monitoramento da horta mais eficiente, uma vez que possui sensores que os níveis de umidade do solo e temperatura do ar, trazendo como solução a irrigação automática quando necessário, além de garantir que o tanque nunca esteja vazio, visando tornar mais fácil a rotina dos responsáveis por ela. 
+O objetivo deste projeto é desenvolver um sistema de irrigação automática para uma horta medicinal nas dependências da UFSC - Campus Araranguá. Este trabalho, realizado no âmbito da disciplina Projeto Integrador I, é conduzido por um grupo de quatro integrantes: Arthur Rodrigues, Fernando Moretti, Lucas Schemes e Pedro Magnavita.
+
+O sistema visa otimizar o monitoramento da horta por meio de sensores que medem os níveis de umidade do solo e a temperatura do ar, enviando esses dados em tempo real para o software Blynk. Essa solução permite a definição, pelo usuário, de parâmetros de temperatura e umidade que determinam a necessidade de irrigação automática. Além disso, o projeto inclui um mecanismo para garantir que o reservatório de água nunca fique vazio, prevenindo falhas na irrigação e garantindo a continuidade do cultivo.
+
+
