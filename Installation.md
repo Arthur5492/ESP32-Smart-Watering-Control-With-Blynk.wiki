@@ -24,7 +24,34 @@ Siga as instruções abaixo para configurar o projeto em seu ambiente local:
 ## **Conexão Blynk**
 <details>
 <summary>Conexão Blynk:</summary>
-Microcontrolador responsável pelo funcionamento geral do sistema, recebendo sinais dos sensores, controlando os dispositivos, assim como enviando os dados recebidos para o usuário.
+# Tutorial Blynk - Configuração Inicial
+
+Acesse a documentação da Blynk por esse [link](https://docs.blynk.io/en/getting-started/template-quick-setup) ou siga o nosso tutorial.
+
+## Passos para Configuração:
+
+1. **Crie sua conta na plataforma Blynk.**
+
+2. **Habilitar modo desenvolvedor**
+   *Atualmente, apenas 1 desenvolvedor é permitido por organização no modo free para evitar problemas de sincronização.*
+
+3. **Criar o projeto:**
+   - Clique em **Developer Zone** e, em seguida, **My templates**.
+   - Crie um novo template.  
+   ![Gif de criação de template](insert-a-gif-link-here)
+
+4. **Configurar o projeto:**
+   - Crie o projeto, preencha com um nome e, na seção de hardware, selecione **ESP32** e configure a conexão com o Wi-Fi.
+
+5. **Obter o Token do Projeto:**
+   - Acesse seu projeto e veja o seu **token** na seção **Firmware Configuration**. Ele é necessário para conectar seu projeto à plataforma Blynk pelo código.
+
+6. **Baixe o aplicativo Blynk no celular:**
+   - Acesse sua conta e vá para o modo desenvolvedor.
+   - Lá, você montará sua HUD para visualizar os dados sendo enviados para o celular.
+
+Para continuar com esse tutorial, acesse a página da Blynk na nossa [wiki aqui](https://github.com/Arthur5492/ESP32-Smart-Watering-Control-With-Blynk/wiki/Blynk).
+
 </details>
 
 ## **Conexão do Circuito**
