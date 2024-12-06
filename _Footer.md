@@ -3,5 +3,5 @@
 </p>
 
 <p align="center">
-  📖 Última atualização: <strong>06/12/2024</strong> | Licenciado sob a <a href="link-da-licenca">[Nome da Licença]</a>.
+  📖 Última atualização: <strong>06/12/2024</strong> | Licenciado sob Universidade Federal de Santa Catarina | UFSC Campus Araranguá</a>.
 </p>
