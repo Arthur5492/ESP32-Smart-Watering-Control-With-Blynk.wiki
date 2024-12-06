@@ -22,7 +22,9 @@ Siga as instruções abaixo para configurar o projeto em seu ambiente local:
      - Selecione o diretório do projeto clonado.
 
 ## **Conexão Blynk**
-ensinar a conexao blynk, ja falo como no zap
+<details>
+<summary>Conexão Blynk:</summary>
+Microcontrolador responsável pelo funcionamento geral do sistema, recebendo sinais dos sensores, controlando os dispositivos, assim como enviando os dados recebidos para o usuário.
 
 ## **Conexão do Circuito**
 - **Foto do Hardware**
