@@ -50,11 +50,18 @@ Acesse a documentação da Blynk por esse [link](https://docs.blynk.io/en/gettin
    - Então, selecione seu template criado previamente
 ![imagem_2024-12-06_104532833](https://github.com/user-attachments/assets/6611afc4-a031-476a-b989-0c679cc2853d)
 
+6. **Tenha acesso aos tokens da Blynk
+   - Para ser enviado os dados do seu projeto para a plataforma Blynk, esses tokens servem como uma conexão entre o seu projeto com um sistema de autenticação via Tokens.
+   - Para acessar seus tokens, clique no seu dispositivo e em Developer tools, em Firmware info terá os seus **3** tokens
+
+![imagem_2024-12-06_105356249](https://github.com/user-attachments/assets/8169fd6b-9ce3-4db8-9988-90ed45b4c01a)
+
+![imagem_2024-12-06_105500144](https://github.com/user-attachments/assets/19254f46-130b-4972-a1a2-334938858de5)
 
 
-![Blynk Firmware Config](https://docs.blynk.io/~gitbook/image?url=https%3A%2F%2F1839001309-files.gitbook.io%2F~%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252F-MBFTVMf7L6S67HOuqVC%252Fuploads%252Fio5LpEO4gFJmn7VmBiOD%252F4-template%2520quick%2520setup-firmware%2520config%25201.png%3Falt%3Dmedia%26token%3Dd0ac519b-0a9c-4ec8-a173-b44422fbd39f&width=768&dpr=4&quality=100&sign=d93d81ef&sv=2)
 
-6. **Baixe o aplicativo Blynk no celular:**
+
+7. **Baixe o aplicativo Blynk no celular:**
    - Acesse sua conta e vá para o modo desenvolvedor.
    - Lá, você montará sua HUD para visualizar os dados sendo enviados para o celular.
 
