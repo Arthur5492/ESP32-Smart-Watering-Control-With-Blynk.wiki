@@ -1,4 +1,8 @@
-## **Hardware Necessário**
+## Conexão Geral
+
+![Conexões drawio (1)](https://github.com/user-attachments/assets/02a6001e-958b-445b-b53d-85637e471d2d)
+
+## Hardware Necessário
 
 Neste tópico serão listados os componentes/materiais essenciais utilizados para o seu funcionamento geral do projeto, contendo seus nomes e informações necessárias para o entendimento da organização e montagem dele, tendo como base o microcontrolador(ESP32), sendo o núcleo do sistema, assim como sensores conectados a ele para o envio e recebimento de dados.
 
