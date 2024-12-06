@@ -27,7 +27,7 @@ Siga as instruções abaixo para configurar o projeto em seu ambiente local:
 
 Acesse a documentação da Blynk por esse [link](https://docs.blynk.io/en/getting-started/template-quick-setup) ou siga o nosso tutorial.
 
-## Passos para Configuração:
+### Passos para Configuração:
 
 1. **Crie sua conta na plataforma Blynk.**
 
