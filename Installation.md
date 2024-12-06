@@ -37,7 +37,7 @@ Acesse a documentação da Blynk por esse [link](https://docs.blynk.io/en/gettin
 3. **Criar o projeto:**
    - Clique em **Developer Zone** e, em seguida, **My templates**.
    - Crie um novo template.  
-   ![Gif de criação de template](insert-a-gif-link-here)
+   ![Gif de criação de template](https://docs.blynk.io/~gitbook/image?url=https%3A%2F%2F1839001309-files.gitbook.io%2F~%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252F-MBFTVMf7L6S67HOuqVC%252Fuploads%252FkEei6AaL3AdxYEAbFZtk%252F2-template%2520quick%2520setup.gif%3Falt%3Dmedia%26token%3D90ecb3f4-a215-4f7d-aa7c-4b978e40869f&width=768&dpr=4&quality=100&sign=bede33c6&sv=2)
 
 4. **Configurar o projeto:**
    - Crie o projeto, preencha com um nome e, na seção de hardware, selecione **ESP32** e configure a conexão com o Wi-Fi.
