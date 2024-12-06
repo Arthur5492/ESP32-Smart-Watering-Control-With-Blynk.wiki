@@ -21,9 +21,9 @@ Siga as instruções abaixo para configurar o projeto em seu ambiente local:
      - No VS Code, vá em Arquivo > Abrir Pasta.
      - Selecione o diretório do projeto clonado.
 
-## **Conexão Blynk**
 
-# Tutorial Blynk - Configuração Inicial
+
+## **Tutorial Blynk - Configuração Inicial**
 
 Acesse a documentação da Blynk por esse [link](https://docs.blynk.io/en/getting-started/template-quick-setup) ou siga o nosso tutorial.
 
