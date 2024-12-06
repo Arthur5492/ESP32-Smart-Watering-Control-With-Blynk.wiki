@@ -65,6 +65,9 @@ Acesse a documentação da Blynk por esse [link](https://docs.blynk.io/en/gettin
    - Em Dispositivos, clique em Editar Dashboard.
    - Lá, você montará sua HUD para visualizar os dados sendo enviados para o celular.
 
+![imagem_2024-12-06_110446974](https://github.com/user-attachments/assets/00320f06-7596-42df-bb96-ce75133a3c40)
+
+
 Para continuar com esse tutorial, acesse a página da Blynk na nossa wiki [aqui](https://github.com/Arthur5492/ESP32-Smart-Watering-Control-With-Blynk/wiki/Blynk). Lá vamos ensinar a como montar sua hud e ligar os dados dos seus sensores com os componentes que a blynk oferece
 
 
