@@ -23,7 +23,7 @@ Siga as instruções abaixo para configurar o projeto em seu ambiente local:
 
 ## **Conexão Blynk**
 <details>
-<summary>Conexão Blynk:</summary>
+<summary>**Conexão Blynk:**</summary>
 Microcontrolador responsável pelo funcionamento geral do sistema, recebendo sinais dos sensores, controlando os dispositivos, assim como enviando os dados recebidos para o usuário.
 </details>
 
