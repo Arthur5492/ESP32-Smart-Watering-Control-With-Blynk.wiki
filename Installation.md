@@ -48,7 +48,8 @@ Acesse a documentação da Blynk por esse [link](https://docs.blynk.io/en/gettin
    - Clique em Devices, New Device e selecione para criar a partir do template
 ![Captura de tela 2024-12-06 104102](https://github.com/user-attachments/assets/76b2cfa1-8c9f-4a86-a21d-07ec36b619fa)
    - Então, selecione seu template criado previamente
-![Captura de tela 2024-12-06 104102](https://github.com/user-attachments/assets/828c0997-ae56-45e9-b2c8-b32f24eb01ba)
+![imagem_2024-12-06_104532833](https://github.com/user-attachments/assets/6611afc4-a031-476a-b989-0c679cc2853d)
+
 
 
 ![Blynk Firmware Config](https://docs.blynk.io/~gitbook/image?url=https%3A%2F%2F1839001309-files.gitbook.io%2F~%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252F-MBFTVMf7L6S67HOuqVC%252Fuploads%252Fio5LpEO4gFJmn7VmBiOD%252F4-template%2520quick%2520setup-firmware%2520config%25201.png%3Falt%3Dmedia%26token%3Dd0ac519b-0a9c-4ec8-a173-b44422fbd39f&width=768&dpr=4&quality=100&sign=d93d81ef&sv=2)
