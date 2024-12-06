@@ -3,7 +3,7 @@
 Este espaço é dedicado à documentação do projeto **ESP32 Smart Watering Control With Blynk**. Aqui você encontrará informações úteis para entender, usar e contribuir com este projeto.
 
 
-## **Introdução**
+## Introdução
 
 O objetivo deste projeto é desenvolver um sistema de irrigação automática para uma horta medicinal nas dependências da UFSC - Campus Araranguá. Este trabalho, realizado no âmbito da disciplina Projeto Integrador I, é conduzido por um grupo de quatro integrantes: Arthur Rodrigues, Fernando Moretti, Lucas Schemes e Pedro Magnavita.
 
