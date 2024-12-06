@@ -61,8 +61,8 @@ Acesse a documentação da Blynk por esse [link](https://docs.blynk.io/en/gettin
 
 
 
-7. **Baixe o aplicativo Blynk no celular:**
-   - Acesse sua conta e vá para o modo desenvolvedor.
+7. **Crie sua HUD:**
+   - Em Dispositivos, clique em Editar Dashboard.
    - Lá, você montará sua HUD para visualizar os dados sendo enviados para o celular.
 
 Para continuar com esse tutorial, acesse a página da Blynk na nossa wiki [aqui](https://github.com/Arthur5492/ESP32-Smart-Watering-Control-With-Blynk/wiki/Blynk). Lá vamos ensinar a como montar sua hud e ligar os dados dos seus sensores com os componentes que a blynk oferece
