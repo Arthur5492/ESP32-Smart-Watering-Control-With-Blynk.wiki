@@ -44,8 +44,12 @@ Acesse a documentação da Blynk por esse [link](https://docs.blynk.io/en/gettin
 
 ![image](https://docs.blynk.io/~gitbook/image?url=https%3A%2F%2F1839001309-files.gitbook.io%2F~%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252F-MBFTVMf7L6S67HOuqVC%252Fuploads%252F0pYDWlOfOUuSsK5kshHz%252F3-template%2520quick%2520setup-new%2520template%25201.png%3Falt%3Dmedia%26token%3D86d6a364-c264-4f65-99d2-101e328cebb2&width=768&dpr=4&quality=100&sign=62ccfdc6&sv=2)
 
-5. **Obter o Token do Projeto:**
-   - Acesse seu projeto e veja o seu **token** na seção **Firmware Configuration**. Ele é necessário para conectar seu projeto à plataforma Blynk pelo código.
+5. **Crie um dispositivo:**
+   - Clique em Devices, New Device e selecione para criar a partir do template
+![Captura de tela 2024-12-06 104102](https://github.com/user-attachments/assets/76b2cfa1-8c9f-4a86-a21d-07ec36b619fa)
+   - Então, selecione seu template criado previamente
+![Captura de tela 2024-12-06 104102](https://github.com/user-attachments/assets/828c0997-ae56-45e9-b2c8-b32f24eb01ba)
+
 
 ![Blynk Firmware Config](https://docs.blynk.io/~gitbook/image?url=https%3A%2F%2F1839001309-files.gitbook.io%2F~%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252F-MBFTVMf7L6S67HOuqVC%252Fuploads%252Fio5LpEO4gFJmn7VmBiOD%252F4-template%2520quick%2520setup-firmware%2520config%25201.png%3Falt%3Dmedia%26token%3Dd0ac519b-0a9c-4ec8-a173-b44422fbd39f&width=768&dpr=4&quality=100&sign=d93d81ef&sv=2)
 
