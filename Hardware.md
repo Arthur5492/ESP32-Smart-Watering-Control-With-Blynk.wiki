@@ -1,6 +1,6 @@
 ## Conexão Geral
 
-![Conexões drawio (1)](https://github.com/user-attachments/assets/02a6001e-958b-445b-b53d-85637e471d2d)
+![Conexões drawio (2)](https://github.com/user-attachments/assets/a3f6ba4e-7334-40a6-a27d-d8876bff33ad)
 
 ## Hardware Necessário
 
