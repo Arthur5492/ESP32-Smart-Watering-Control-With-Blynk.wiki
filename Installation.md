@@ -21,7 +21,7 @@ Siga as instruções abaixo para configurar o projeto em seu ambiente local:
      - No VS Code, vá em Arquivo > Abrir Pasta.
      - Selecione o diretório do projeto clonado.
 
-<details>## **Conexão Blynk**
+## **Conexão Blynk**
 
 # Tutorial Blynk - Configuração Inicial
 
@@ -51,7 +51,7 @@ Acesse a documentação da Blynk por esse [link](https://docs.blynk.io/en/gettin
 
 Para continuar com esse tutorial, acesse a página da Blynk na nossa [wiki aqui](https://github.com/Arthur5492/ESP32-Smart-Watering-Control-With-Blynk/wiki/Blynk).
 
-</details>
+
 
 ## **Conexão do Circuito**
 - **Foto do Hardware**
