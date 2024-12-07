@@ -12,6 +12,4 @@ Este espaço é dedicado à documentação do projeto **ESP32 Smart Watering Con
 
 4.[Blynk Configuration](./4.Blynk-HUD-Configuration): Configuração da plataforma blynk
 
-5.[Testes](5.Tests): Demonstração de como foi testato o protótipo deste projeto 
-
 
