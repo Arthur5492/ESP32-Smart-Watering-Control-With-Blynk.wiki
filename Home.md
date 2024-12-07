@@ -6,9 +6,9 @@ Este espaço é dedicado à documentação do projeto **ESP32 Smart Watering Con
 
 1.[Home](./Home): Você está aqui!
 
-2.[Hardware](./2Hardware): Aprenda a conexão dos circuitos
+2.[Hardware](./2.Hardware): Aprenda a conexão dos circuitos
 
-3.[Installation](./3Installation): Aprenda a configurar o projeto no seu ambiente local
+3.[Installation](./3.Installation): Aprenda a configurar o projeto no seu ambiente local
 
 4.[Blynk Configuration](./4.Blynk-Configuration): Configuração da plataforma blynk
 
