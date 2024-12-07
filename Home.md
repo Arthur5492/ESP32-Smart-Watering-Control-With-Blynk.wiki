@@ -4,7 +4,7 @@ Este espaço é dedicado à documentação do projeto **ESP32 Smart Watering Con
 
 ## **Fluxo de instalação**
 
-1.[Overview](1.Overview): Você está aqui!
+1.[Home](./Home): Você está aqui!
 
 2.[Hardware](./2Hardware): Aprenda a conexão dos circuitos
 
