@@ -87,3 +87,10 @@ Você precisará criar as seguintes **datastreams** para monitorar os sensores d
 #### Dashboard(HUD)
 
 ![image](https://github.com/user-attachments/assets/f4ace975-5c51-47d1-8bdc-57f7f49f617c)
+
+### Alterações Necessárias no código
+
+- No arquivo blynkHandler.h troque os TOKENS para o seu especifico da Blynk previamente ensinado:
+
+![image](https://github.com/user-attachments/assets/fb595f4d-e775-452f-a01e-701f38a36f72)
+
