@@ -2,7 +2,7 @@
 
 Este espaço é dedicado à documentação do projeto **ESP32 Smart Watering Control With Blynk**. Aqui você encontrará informações úteis para entender, usar e contribuir com este projeto.
 
-## **Fluxo de instalação**
+## **Get Started**
 
 1.[Home](./Home): Você está aqui!
 
